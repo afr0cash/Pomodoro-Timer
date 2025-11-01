@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header" role="banner">
+        <h1 class="title">Sage's Pomodoro Timer</h1>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <div class="timer-container">
+          <div class="session-type">
+            <span id="sessionType">Focus</span>
+            <span class="session-counter">Session <span id="sessionCount">1</span></span>
+          </div>
+
+          <div class="timer-wrapper">
+            <svg class="progress-ring" width="280" height="280">
+              <circle class="progress-ring-bg" cx="140" cy="140" r="130" />
+              <circle id="progressRing" class="progress-ring-fill" cx="140" cy="140" r="130" />
+            </svg>
+            <div class="timer-display">
+              <div id="timeDisplay" class="time">25:00</div>
+            </div>
+          </div>
+
+          <div class="controls">
+            <button id="startPauseBtn" class="btn primary" aria-label="Start timer">
+              <span class="btn-text">Start</span>
+            </button>
+            <button id="resetBtn" class="btn" aria-label="Reset timer">Reset</button>
+          </div>
+
+          <div class="presets">
+            <button class="preset-btn" data-minutes="25">25 min</button>
+            <button class="preset-btn" data-minutes="15">15 min</button>
+            <button class="preset-btn" data-minutes="5">5 min</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="attribution">
+        <span>Day 28 · Pomodoro Timer</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
